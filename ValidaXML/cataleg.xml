@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE cataleg_musica SYSTEM "cataleg.dtd">
+
+<cataleg_musica>
+
+    <llista_artistes>
+
+        <artista id="a1">
+            <nom>Artista Sense Dades</nom>
+        </artista>
+
+        <artista id="a2">
+            <nom>Artista Amb País</nom>
+            <pais>Espanya</pais>
+        </artista>
+
+        <artista id="a3">
+            <nom>Artista Amb Gènere</nom>
+            <genere>Rock</genere>
+        </artista>
+
+        <artista id="a4">
+            <nom>Artista Complet</nom>
+            <pais>Regne Unit</pais>
+            <genere>Pop</genere>
+        </artista>
+
+    </llista_artistes>
+
+    <llista_albumes>
+
+        <album id="al1">
+            <titol>Primer Àlbum</titol>
+            <any>2020</any>
+            <artistes>
+                <artista_ref ref="a1"/>
+                <artista_ref ref="a2"/>
+            </artistes>
+        </album>
+
+        <album id="al2">
+            <titol>Segon Àlbum</titol>
+            <any>2022</any>
+            <artistes>
+                <artista_ref ref="a3"/>
+                <artista_ref ref="a4"/>
+            </artistes>
+        </album>
+
+    </llista_albumes>
+
+    <llista_recomanacions_albumes>
+        <recomanacio ref="al1"/>
+        <recomanacio ref="al2"/>
+    </llista_recomanacions_albumes>
+
+</cataleg_musica>

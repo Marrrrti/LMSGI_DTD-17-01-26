@@ -1,0 +1,24 @@
+<!ELEMENT joc (titol, companyia, plataforma, anyllancament, modesJoc, personatges, regions)>
+
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT companyia (#PCDATA)>
+<!ELEMENT plataforma (#PCDATA)>
+<!ELEMENT anyllancament (#PCDATA)>
+
+<!ELEMENT modesJoc (mode+)>
+<!ELEMENT mode (#PCDATA)>
+<!ATTLIST mode principal (si | no) #REQUIRED>
+
+<!ELEMENT personatges (personatge+)>
+<!ELEMENT personatge (nom)>
+<!ATTLIST personatge
+          tipus (heroi | princesa | antagonista) #REQUIRED
+          jugable (si | no) #REQUIRED>
+
+<!ELEMENT nom (#PCDATA)>
+
+<!ELEMENT regions (regio+)>
+<!ELEMENT regio (nom, nota?)>
+<!ATTLIST regio clima (fred | calid | neutre) #REQUIRED>
+
+<!ELEMENT nota (#PCDATA)>
